@@ -1,0 +1,112 @@
+:root {
+  --bg: #171717;
+  --card: #1f1f1f;
+
+  --borber: #f9ee16;
+
+  --text: #ffff;
+
+  --lvl1-border: #3061e7;
+  --lvl2-border: #2cf017;
+  --lvl3-border: #8d45e6;
+
+  --lvl1: #171cb6;
+  --lvl2: #7df14f;
+  --lvl3: #6e08ea;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: sans-serif;
+  background-color: var(--bg);
+}
+
+.container {
+  width: auto;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  width: 500px;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  background-color: var(--card);
+  border-radius: 20px;
+  box-shadow: 0 0 20px var(--border);
+}
+.coins {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+.coins img {
+  width: 50px;
+  height: 50px;
+  background-color: inherit;
+}
+.coins span {
+  color: var(--text);
+  font-size: 28px;
+}
+.humster_container {
+  width: 220px;
+  height: 220px;
+  border-radius: 100%;
+  border: #000000;
+}
+.humster_container button {
+  width: 200px;
+  height: 200px;
+  background-color: inherit;
+  border: none;
+}
+.humster_container img {
+  width: 180px;
+  height: 180px;
+  padding: 10px;
+  border-radius: 100%;
+  border: 5px solid var(--lvl1-border);
+  background-color: var(--lvl1);
+}
+.energy {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+.energy img {
+  width: 50px;
+  height: 50px;
+}
+.energy span {
+  color: var(--text);
+  font-size: 28px;
+}
+
+.humster_container[level="1"] img {
+  background-color: var(--lvl1);
+  border: 5px solid var(--lvl1-border);
+}
+.humster_container[level="2"] img {
+  background-color: var(--lvl2);
+  border: 5px solid var(--lvl2-border);
+}
+.humster_container[level="3"] img {
+  background-color: var(--lvl3);
+  border: 5px solid var(--lvl3-border);
+}

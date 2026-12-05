@@ -45,6 +45,7 @@
   height: 200px;
   background-color: var(--card-color);
   border-radius: 20px;
+  gap: 20px;
 }
 .INN_input {
   border: none;

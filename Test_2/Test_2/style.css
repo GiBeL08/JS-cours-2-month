@@ -1,0 +1,76 @@
+:root {
+  --card-color: #fff;
+  --card-color-man: #402fc4;
+  --card-color-woman: #df30ce;
+  --card-color-company: #999999;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+.container {
+  width: auto;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(101, 100, 100);
+  gap: 50px;
+}
+.form {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.form button {
+  width: 180px;
+  padding: 15px 0px;
+  background-color: #12a023;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 150px;
+  height: 200px;
+  background-color: var(--card-color);
+  border-radius: 20px;
+  gap: 20px;
+}
+.INN_input {
+  border: none;
+  border-radius: 20px;
+  border-color: inherit;
+  background: transparent;
+  font: inherit;
+  background-color: #fff;
+  padding: 10px 20px;
+}
+input[type="number"]:focus {
+  outline: none;
+}
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.card[color="company"] {
+  background-color: var(--card-color-company);
+}
+.card[color="man"] {
+  background-color: var(--card-color-man);
+}
+.card[color="woman"] {
+  background-color: var(--card-color-woman);
+}
